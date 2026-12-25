@@ -41,7 +41,6 @@ public class BlogService {
     public Blog getBolgById(String id) {
         for (Blog findBlog : blogs) {
             if (findBlog.getId().equalsIgnoreCase(id)) {
-
                 return findBlog;
             }
         }
